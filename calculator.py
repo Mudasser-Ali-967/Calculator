@@ -26,7 +26,7 @@ def clear_calc():
 # 3. The Calculator Screen (Using st.info for a nice blue box)
 st.text_input(label="Calculator Display",
     label_visibility="collapsed",
-    value=st.session_state.math_equation,
+    #value=st.session_state.math_equation,
     key="math_equation",
     on_change=calculate_result,
     placeholder="0")
